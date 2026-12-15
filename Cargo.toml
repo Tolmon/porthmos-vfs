@@ -1,0 +1,22 @@
+[workspace]
+resolver = "3"
+members = ["porthmos-*"]
+
+[workspace.package]
+version = "0.1.0"
+edition = "2024"
+license = "MIT"
+repository = "https://github.com/Tolmon/porthmos-vfs"
+
+[workspace.dependencies]
+anyhow = "1.0.104"
+async-trait = "0.1"
+libc = "0.2"
+serde = { version = "1.0.229", features = ["derive"] }
+tempfile = "3.27.0"
+tokio = { version = "1.53.1", features = ["rt-multi-thread", "macros", "fs", "io-util", "time", "sync"] }
+toml = "1.1.6"
+tracing = "0.1.44"
+unicode-width = "0.2.2"
+windows-sys = "0.61"
+porthmos-vfs = { path = "porthmos-vfs" }
